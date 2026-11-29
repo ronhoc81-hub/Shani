@@ -284,3 +284,6 @@ html.gs body{filter:grayscale(1)}
 .wm-line{position:relative;width:86px;height:1px;background:var(--gold)}
 .wm-line i{position:absolute;top:-2.5px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--gold)}
 .wm-2{font-family:var(--sans);font-weight:300;font-size:11px;letter-spacing:.55em;margin-inline-end:-.55em;color:var(--ink-soft)}
+
+.brand-logo{height:64px;width:auto;display:block}
+@media (max-width:760px){.brand-logo{height:48px}}
